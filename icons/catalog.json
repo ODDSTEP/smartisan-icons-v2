@@ -670,10 +670,18 @@
       }
     },
     "browser": {
-      "name": "browser",
-      "category": "other",
+      "name": "浏览器",
+      "category": "system",
       "packages": [
-        "browser"
+        "com.android.browser",
+        "com.vivo.browser",
+        "com.huawei.browser",
+        "com.hihonor.browser",
+        "com.sec.android.app.sbrowser",
+        "com.heytap.browser",
+        "com.oppo.browser",
+        "com.meizu.flyme.browser",
+        "com.smartisanos.browser"
       ],
       "aliases": [],
       "keywords": [],
@@ -681,10 +689,12 @@
         "browser"
       ],
       "primary": "browser",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -747,10 +757,19 @@
       }
     },
     "calculator": {
-      "name": "calculator",
-      "category": "other",
+      "name": "计算器",
+      "category": "system",
       "packages": [
-        "calculator"
+        "com.android.calculator2",
+        "com.google.android.calculator",
+        "com.miui.calculator",
+        "com.huawei.calculator",
+        "com.hihonor.calculator",
+        "com.sec.android.app.popupcalculator",
+        "com.android.bbkcalculator",
+        "com.coloros.calculator",
+        "com.oneplus.calculator",
+        "com.smartisanos.calculator"
       ],
       "aliases": [],
       "keywords": [],
@@ -758,18 +777,26 @@
         "calculator"
       ],
       "primary": "calculator",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
     "calendar": {
-      "name": "calendar",
-      "category": "other",
+      "name": "日历",
+      "category": "system",
       "packages": [
-        "calendar"
+        "com.android.calendar",
+        "com.google.android.calendar",
+        "com.bbk.calendar",
+        "com.samsung.android.calendar",
+        "com.huawei.calendar",
+        "com.oneplus.calendar",
+        "com.smartisanos.calendar"
       ],
       "aliases": [],
       "keywords": [],
@@ -777,18 +804,29 @@
         "calendar"
       ],
       "primary": "calendar",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
     "camera": {
-      "name": "camera",
-      "category": "other",
+      "name": "相机",
+      "category": "system",
       "packages": [
-        "camera"
+        "com.android.camera",
+        "com.android.camera2",
+        "com.huawei.camera",
+        "com.sec.android.app.camera",
+        "com.meizu.media.camera",
+        "com.vivo.camera",
+        "com.oplus.camera",
+        "com.oneplus.camera",
+        "com.hihonor.camera",
+        "com.htc.camera"
       ],
       "aliases": [],
       "keywords": [],
@@ -796,10 +834,12 @@
         "camera"
       ],
       "primary": "camera",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -1250,10 +1290,18 @@
       "pinyin": {}
     },
     "clock": {
-      "name": "clock",
-      "category": "other",
+      "name": "时钟",
+      "category": "system",
       "packages": [
-        "clock"
+        "com.android.deskclock",
+        "com.google.android.deskclock",
+        "com.sec.android.app.clockpackage",
+        "com.smartisanos.clock",
+        "com.android.BBKClock",
+        "com.huawei.deskclock",
+        "com.hihonor.deskclock",
+        "com.oneplus.deskclock",
+        "com.coloros.alarmclock"
       ],
       "aliases": [],
       "keywords": [],
@@ -1261,10 +1309,12 @@
         "clock"
       ],
       "primary": "clock",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -55130,10 +55180,11 @@
       "pinyin": {}
     },
     "com_smartisan_bbs": {
-      "name": "com.smartisan.bbs",
-      "category": "social",
+      "name": "锤子论坛",
+      "category": "system",
       "packages": [
-        "com.smartisan.bbs"
+        "com.smartisan.bbs",
+        "com.smartisanos.bbs"
       ],
       "aliases": [],
       "keywords": [],
@@ -55144,10 +55195,12 @@
       "metadataSources": [
         "launcher/assets/apps_category.json"
       ],
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unverified",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {
         "fdroid:com.smartisan.bbs": "not_found",
         "project": "no_additional_name_source",
@@ -55157,10 +55210,11 @@
       "pinyin": {}
     },
     "com_smartisan_clock": {
-      "name": "com.smartisan.clock",
-      "category": "other",
+      "name": "时钟（Smartisan）",
+      "category": "system",
       "packages": [
-        "com.smartisan.clock"
+        "com.smartisan.clock",
+        "com.smartisanos.clock"
       ],
       "aliases": [],
       "keywords": [],
@@ -55168,10 +55222,12 @@
         "com_smartisan_clock"
       ],
       "primary": "com_smartisan_clock",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {
         "fdroid:com.smartisan.clock": "not_found",
         "project": "no_additional_name_source",
@@ -55181,10 +55237,11 @@
       "pinyin": {}
     },
     "com_smartisan_contacts": {
-      "name": "com.smartisan.contacts",
-      "category": "other",
+      "name": "联系人（Smartisan）",
+      "category": "system",
       "packages": [
-        "com.smartisan.contacts"
+        "com.smartisan.contacts",
+        "com.smartisanos.contacts"
       ],
       "aliases": [],
       "keywords": [],
@@ -55192,18 +55249,21 @@
         "com_smartisan_contacts"
       ],
       "primary": "com_smartisan_contacts",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
     "com_smartisan_drivingmode": {
-      "name": "com.smartisan.drivingmode",
-      "category": "travel",
+      "name": "驾驶模式（Smartisan）",
+      "category": "system",
       "packages": [
-        "com.smartisan.drivingmode"
+        "com.smartisan.drivingmode",
+        "com.smartisanos.drivingmode"
       ],
       "aliases": [],
       "keywords": [],
@@ -55214,10 +55274,12 @@
       "metadataSources": [
         "launcher/assets/apps_category.json"
       ],
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unverified",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {
         "fdroid:com.smartisan.drivingmode": "not_found",
         "project": "no_additional_name_source",
@@ -55227,10 +55289,11 @@
       "pinyin": {}
     },
     "com_smartisan_email": {
-      "name": "com.smartisan.email",
-      "category": "other",
+      "name": "邮件（Smartisan）",
+      "category": "system",
       "packages": [
-        "com.smartisan.email"
+        "com.smartisan.email",
+        "com.smartisanos.email"
       ],
       "aliases": [],
       "keywords": [],
@@ -55238,10 +55301,12 @@
         "com_smartisan_email"
       ],
       "primary": "com_smartisan_email",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {
         "fdroid:com.smartisan.email": "not_found",
         "project": "no_additional_name_source",
@@ -55251,10 +55316,11 @@
       "pinyin": {}
     },
     "com_smartisan_mms": {
-      "name": "com.smartisan.mms",
-      "category": "other",
+      "name": "信息（Smartisan）",
+      "category": "system",
       "packages": [
-        "com.smartisan.mms"
+        "com.smartisan.mms",
+        "com.smartisanos.mms"
       ],
       "aliases": [],
       "keywords": [],
@@ -55262,18 +55328,21 @@
         "com_smartisan_mms"
       ],
       "primary": "com_smartisan_mms",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
     "com_smartisan_mover": {
-      "name": "com.smartisan.mover",
-      "category": "tools",
+      "name": "换机（Smartisan）",
+      "category": "system",
       "packages": [
-        "com.smartisan.mover"
+        "com.smartisan.mover",
+        "com.smartisanos.mover"
       ],
       "aliases": [],
       "keywords": [],
@@ -55284,10 +55353,12 @@
       "metadataSources": [
         "launcher/assets/apps_category.json"
       ],
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unverified",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {
         "fdroid:com.smartisan.mover": "not_found",
         "project": "no_additional_name_source",
@@ -55298,9 +55369,10 @@
     },
     "com_smartisan_notes": {
       "name": "锤子便签",
-      "category": "productivity",
+      "category": "system",
       "packages": [
-        "com.smartisan.notes"
+        "com.smartisan.notes",
+        "com.smartisanos.notes"
       ],
       "aliases": [],
       "keywords": [],
@@ -55312,7 +55384,7 @@
         "launcher/assets/apps_category.json"
       ],
       "tags": [
-        "备忘录/笔记"
+        "系统应用"
       ],
       "evidence": [
         {
@@ -55354,10 +55426,11 @@
       }
     },
     "com_smartisan_reader": {
-      "name": "com.smartisan.reader",
-      "category": "news",
+      "name": "阅读（Smartisan）",
+      "category": "system",
       "packages": [
-        "com.smartisan.reader"
+        "com.smartisan.reader",
+        "com.smartisanos.reader"
       ],
       "aliases": [],
       "keywords": [],
@@ -55368,10 +55441,12 @@
       "metadataSources": [
         "launcher/assets/apps_category.json"
       ],
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unverified",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {
         "fdroid:com.smartisan.reader": "not_found",
         "project": "no_additional_name_source",
@@ -76274,10 +76349,19 @@
       "pinyin": {}
     },
     "file_manager": {
-      "name": "file.manager",
-      "category": "other",
+      "name": "文件管理",
+      "category": "system",
       "packages": [
-        "file.manager"
+        "com.android.fileexplorer",
+        "com.smartisanos.filemanager",
+        "com.huawei.filemanager",
+        "com.hihonor.filemanager",
+        "com.mi.android.globalFileexplorer",
+        "com.sec.android.app.myfiles",
+        "com.vivo.filemanager",
+        "com.coloros.filemanager",
+        "com.android.documentsui",
+        "com.oneplus.filemanager"
       ],
       "aliases": [],
       "keywords": [],
@@ -76285,10 +76369,12 @@
         "file_manager"
       ],
       "primary": "file_manager",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -76634,10 +76720,21 @@
       "pinyin": {}
     },
     "gallery": {
-      "name": "gallery",
-      "category": "other",
+      "name": "相册",
+      "category": "system",
       "packages": [
-        "gallery"
+        "com.android.gallery3d",
+        "com.miui.gallery",
+        "com.sec.android.gallery3d",
+        "com.meizu.media.gallery",
+        "com.vivo.gallery",
+        "com.huawei.gallery",
+        "com.huawei.photos",
+        "com.hihonor.gallery",
+        "com.oneplus.gallery",
+        "com.coloros.gallery3d",
+        "com.htc.album",
+        "com.smartisanos.gallery"
       ],
       "aliases": [],
       "keywords": [],
@@ -76645,18 +76742,25 @@
         "gallery"
       ],
       "primary": "gallery",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
     "game_center": {
-      "name": "game.center",
-      "category": "other",
+      "name": "游戏中心",
+      "category": "system",
       "packages": [
-        "game.center"
+        "com.xiaomi.gamecenter",
+        "com.coloros.gamespace",
+        "com.nearme.gamecenter",
+        "com.oneplus.gamespace",
+        "com.huawei.gamebox",
+        "com.hihonor.gamecenter"
       ],
       "aliases": [],
       "keywords": [],
@@ -76664,10 +76768,12 @@
         "game_center"
       ],
       "primary": "game_center",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -78337,10 +78443,15 @@
       "pinyin": {}
     },
     "mail": {
-      "name": "mail",
-      "category": "other",
+      "name": "邮件",
+      "category": "system",
       "packages": [
-        "mail"
+        "com.android.email",
+        "com.google.android.gm",
+        "com.vivo.email",
+        "com.samsung.android.email.provider",
+        "com.huawei.email",
+        "com.smartisanos.email"
       ],
       "aliases": [],
       "keywords": [],
@@ -78348,18 +78459,30 @@
         "mail"
       ],
       "primary": "mail",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
     "market": {
-      "name": "market",
-      "category": "other",
+      "name": "应用商店",
+      "category": "system",
       "packages": [
-        "market"
+        "com.smartisanos.appstore",
+        "com.bbk.appstore",
+        "com.vivo.appstore",
+        "com.xiaomi.market",
+        "com.heytap.market",
+        "com.oppo.market",
+        "com.huawei.appmarket",
+        "com.hihonor.appmarket",
+        "com.sec.android.app.samsungapps",
+        "com.meizu.mstore",
+        "com.oneplus.market"
       ],
       "aliases": [],
       "keywords": [],
@@ -78367,10 +78490,12 @@
         "market"
       ],
       "primary": "market",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -79014,10 +79139,17 @@
       "pinyin": {}
     },
     "messages": {
-      "name": "messages",
-      "category": "other",
+      "name": "信息",
+      "category": "system",
       "packages": [
-        "messages"
+        "com.android.mms",
+        "com.android.messaging",
+        "com.google.android.apps.messaging",
+        "com.samsung.android.messaging",
+        "com.huawei.mms",
+        "com.hihonor.mms",
+        "com.oneplus.mms",
+        "com.smartisanos.mms"
       ],
       "aliases": [],
       "keywords": [],
@@ -79025,10 +79157,12 @@
         "messages"
       ],
       "primary": "messages",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -79240,10 +79374,18 @@
       "pinyin": {}
     },
     "music": {
-      "name": "music",
-      "category": "other",
+      "name": "音乐",
+      "category": "system",
       "packages": [
-        "music"
+        "com.android.music",
+        "com.smartisanos.music",
+        "com.miui.player",
+        "com.huawei.music",
+        "com.huawei.hmusic",
+        "com.hihonor.music",
+        "com.android.bbkmusic",
+        "com.oneplus.music",
+        "com.sec.android.app.music"
       ],
       "aliases": [],
       "keywords": [],
@@ -79251,10 +79393,12 @@
         "music"
       ],
       "primary": "music",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -80018,10 +80162,18 @@
       "pinyin": {}
     },
     "notes": {
-      "name": "notes",
-      "category": "other",
+      "name": "便签",
+      "category": "system",
       "packages": [
-        "notes"
+        "com.smartisanos.notes",
+        "com.smartisan.notes",
+        "com.android.notes",
+        "com.miui.notes",
+        "com.coloros.note",
+        "com.oneplus.note",
+        "com.samsung.android.app.notes",
+        "com.huawei.notepad",
+        "com.hihonor.notepad"
       ],
       "aliases": [],
       "keywords": [],
@@ -80029,10 +80181,12 @@
         "notes"
       ],
       "primary": "notes",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -80198,10 +80352,11 @@
       }
     },
     "one_step": {
-      "name": "one.step",
-      "category": "other",
+      "name": "一步（Smartisan）",
+      "category": "system",
       "packages": [
-        "one.step"
+        "com.smartisanos.onestep",
+        "com.smartisan.onestep"
       ],
       "aliases": [],
       "keywords": [],
@@ -80209,10 +80364,12 @@
         "one_step"
       ],
       "primary": "one_step",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -81308,10 +81465,16 @@
       "pinyin": {}
     },
     "phone": {
-      "name": "phone",
-      "category": "other",
+      "name": "电话",
+      "category": "system",
       "packages": [
-        "phone"
+        "com.android.dialer",
+        "com.google.android.dialer",
+        "com.samsung.android.dialer",
+        "com.oneplus.dialer",
+        "com.android.contacts",
+        "com.huawei.contacts",
+        "com.smartisanos.phone"
       ],
       "aliases": [],
       "keywords": [],
@@ -81319,10 +81482,12 @@
         "phone"
       ],
       "primary": "phone",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -81764,10 +81929,16 @@
       "nameEn": "TuneIn Radio Pro - Live Radio"
     },
     "recorder": {
-      "name": "recorder",
-      "category": "other",
+      "name": "录音机",
+      "category": "system",
       "packages": [
-        "recorder"
+        "com.android.soundrecorder",
+        "com.android.bbksoundrecorder",
+        "com.coloros.soundrecorder",
+        "com.oneplus.soundrecorder",
+        "com.sec.android.app.voicenote",
+        "com.huawei.soundrecorder",
+        "com.smartisanos.soundrecorder"
       ],
       "aliases": [],
       "keywords": [],
@@ -81775,10 +81946,12 @@
         "recorder"
       ],
       "primary": "recorder",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -81958,10 +82131,11 @@
       "pinyin": {}
     },
     "settings": {
-      "name": "settings",
-      "category": "other",
+      "name": "设置",
+      "category": "system",
       "packages": [
-        "settings"
+        "com.android.settings",
+        "com.smartisanos.settings"
       ],
       "aliases": [],
       "keywords": [],
@@ -81969,10 +82143,12 @@
         "settings"
       ],
       "primary": "settings",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -82199,10 +82375,11 @@
       "pinyin": {}
     },
     "smartisan_screen_recording": {
-      "name": "smartisan.screen.recording",
-      "category": "other",
+      "name": "录屏（Smartisan）",
+      "category": "system",
       "packages": [
-        "smartisan.screen.recording"
+        "smartisan.screen.recording",
+        "com.smartisanos.screenrecorder"
       ],
       "aliases": [],
       "keywords": [],
@@ -82210,10 +82387,12 @@
         "smartisan_screen_recording"
       ],
       "primary": "smartisan_screen_recording",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },
@@ -83702,10 +83881,19 @@
       "pinyin": {}
     },
     "weather": {
-      "name": "weather",
-      "category": "other",
+      "name": "天气",
+      "category": "system",
       "packages": [
-        "weather"
+        "com.smartisanos.weather",
+        "com.miui.weather2",
+        "com.huawei.android.totemweather",
+        "com.huawei.weather",
+        "com.hihonor.weather",
+        "com.meizu.flyme.weather",
+        "com.vivo.weather",
+        "com.coloros.weather2",
+        "com.oneplus.weather",
+        "com.sec.android.daemonapp"
       ],
       "aliases": [],
       "keywords": [],
@@ -83713,10 +83901,12 @@
         "weather"
       ],
       "primary": "weather",
-      "tags": [],
+      "tags": [
+        "系统应用"
+      ],
       "evidence": [],
-      "nameStatus": "unresolved",
-      "categoryStatus": "unresolved",
+      "nameStatus": "verified",
+      "categoryStatus": "verified",
       "review": {},
       "pinyin": {}
     },

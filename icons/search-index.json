@@ -595,25 +595,43 @@
     },
     {
       "sourceId": "browser",
-      "name": "browser",
-      "category": "other",
+      "name": "浏览器",
+      "category": "system",
       "terms": [
         "browser",
-        "browser",
-        "other",
-        "其他"
+        "浏览器",
+        "system",
+        "系统",
+        "com.android.browser",
+        "com.vivo.browser",
+        "com.huawei.browser",
+        "com.hihonor.browser",
+        "com.sec.android.app.sbrowser",
+        "com.heytap.browser",
+        "com.oppo.browser",
+        "com.meizu.flyme.browser",
+        "com.smartisanos.browser"
       ],
       "groups": {
         "names": [
-          "browser"
+          "浏览器"
         ],
         "identities": [
-          "browser",
+          "com.android.browser",
+          "com.vivo.browser",
+          "com.huawei.browser",
+          "com.hihonor.browser",
+          "com.sec.android.app.sbrowser",
+          "com.heytap.browser",
+          "com.oppo.browser",
+          "com.meizu.flyme.browser",
+          "com.smartisanos.browser",
           "browser"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -658,73 +676,127 @@
     },
     {
       "sourceId": "calculator",
-      "name": "calculator",
-      "category": "other",
+      "name": "计算器",
+      "category": "system",
       "terms": [
         "calculator",
-        "calculator",
-        "other",
-        "其他"
+        "计算器",
+        "system",
+        "系统",
+        "com.android.calculator2",
+        "com.google.android.calculator",
+        "com.miui.calculator",
+        "com.huawei.calculator",
+        "com.hihonor.calculator",
+        "com.sec.android.app.popupcalculator",
+        "com.android.bbkcalculator",
+        "com.coloros.calculator",
+        "com.oneplus.calculator",
+        "com.smartisanos.calculator"
       ],
       "groups": {
         "names": [
-          "calculator"
+          "计算器"
         ],
         "identities": [
-          "calculator",
+          "com.android.calculator2",
+          "com.google.android.calculator",
+          "com.miui.calculator",
+          "com.huawei.calculator",
+          "com.hihonor.calculator",
+          "com.sec.android.app.popupcalculator",
+          "com.android.bbkcalculator",
+          "com.coloros.calculator",
+          "com.oneplus.calculator",
+          "com.smartisanos.calculator",
           "calculator"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "calendar",
-      "name": "calendar",
-      "category": "other",
+      "name": "日历",
+      "category": "system",
       "terms": [
         "calendar",
-        "calendar",
-        "other",
-        "其他"
+        "日历",
+        "system",
+        "系统",
+        "com.android.calendar",
+        "com.google.android.calendar",
+        "com.bbk.calendar",
+        "com.samsung.android.calendar",
+        "com.huawei.calendar",
+        "com.oneplus.calendar",
+        "com.smartisanos.calendar"
       ],
       "groups": {
         "names": [
-          "calendar"
+          "日历"
         ],
         "identities": [
-          "calendar",
+          "com.android.calendar",
+          "com.google.android.calendar",
+          "com.bbk.calendar",
+          "com.samsung.android.calendar",
+          "com.huawei.calendar",
+          "com.oneplus.calendar",
+          "com.smartisanos.calendar",
           "calendar"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "camera",
-      "name": "camera",
-      "category": "other",
+      "name": "相机",
+      "category": "system",
       "terms": [
         "camera",
-        "camera",
-        "other",
-        "其他"
+        "相机",
+        "system",
+        "系统",
+        "com.android.camera",
+        "com.android.camera2",
+        "com.huawei.camera",
+        "com.sec.android.app.camera",
+        "com.meizu.media.camera",
+        "com.vivo.camera",
+        "com.oplus.camera",
+        "com.oneplus.camera",
+        "com.hihonor.camera",
+        "com.htc.camera"
       ],
       "groups": {
         "names": [
-          "camera"
+          "相机"
         ],
         "identities": [
-          "camera",
+          "com.android.camera",
+          "com.android.camera2",
+          "com.huawei.camera",
+          "com.sec.android.app.camera",
+          "com.meizu.media.camera",
+          "com.vivo.camera",
+          "com.oplus.camera",
+          "com.oneplus.camera",
+          "com.hihonor.camera",
+          "com.htc.camera",
           "camera"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -1083,25 +1155,43 @@
     },
     {
       "sourceId": "clock",
-      "name": "clock",
-      "category": "other",
+      "name": "时钟",
+      "category": "system",
       "terms": [
         "clock",
-        "clock",
-        "other",
-        "其他"
+        "时钟",
+        "system",
+        "系统",
+        "com.android.deskclock",
+        "com.google.android.deskclock",
+        "com.sec.android.app.clockpackage",
+        "com.smartisanos.clock",
+        "com.android.BBKClock",
+        "com.huawei.deskclock",
+        "com.hihonor.deskclock",
+        "com.oneplus.deskclock",
+        "com.coloros.alarmclock"
       ],
       "groups": {
         "names": [
-          "clock"
+          "时钟"
         ],
         "identities": [
-          "clock",
+          "com.android.deskclock",
+          "com.google.android.deskclock",
+          "com.sec.android.app.clockpackage",
+          "com.smartisanos.clock",
+          "com.android.BBKClock",
+          "com.huawei.deskclock",
+          "com.hihonor.deskclock",
+          "com.oneplus.deskclock",
+          "com.coloros.alarmclock",
           "clock"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -40602,212 +40692,253 @@
     },
     {
       "sourceId": "com_smartisan_bbs",
-      "name": "com.smartisan.bbs",
-      "category": "social",
+      "name": "锤子论坛",
+      "category": "system",
       "terms": [
         "com_smartisan_bbs",
+        "锤子论坛",
+        "system",
+        "系统",
         "com.smartisan.bbs",
-        "social",
-        "社交"
+        "com.smartisanos.bbs"
       ],
       "groups": {
+        "names": [
+          "锤子论坛"
+        ],
         "identities": [
           "com.smartisan.bbs",
+          "com.smartisanos.bbs",
           "com_smartisan_bbs"
         ],
         "keywords": [
-          "social",
-          "社交"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "com_smartisan_clock",
-      "name": "com.smartisan.clock",
-      "category": "other",
+      "name": "时钟（Smartisan）",
+      "category": "system",
       "terms": [
         "com_smartisan_clock",
+        "时钟（Smartisan）",
+        "system",
+        "系统",
         "com.smartisan.clock",
-        "other",
-        "其他"
+        "com.smartisanos.clock"
       ],
       "groups": {
+        "names": [
+          "时钟（Smartisan）"
+        ],
         "identities": [
           "com.smartisan.clock",
+          "com.smartisanos.clock",
           "com_smartisan_clock"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "com_smartisan_contacts",
-      "name": "com.smartisan.contacts",
-      "category": "other",
+      "name": "联系人（Smartisan）",
+      "category": "system",
       "terms": [
         "com_smartisan_contacts",
+        "联系人（Smartisan）",
+        "system",
+        "系统",
         "com.smartisan.contacts",
-        "other",
-        "其他"
+        "com.smartisanos.contacts"
       ],
       "groups": {
         "names": [
-          "com.smartisan.contacts"
+          "联系人（Smartisan）"
         ],
         "identities": [
           "com.smartisan.contacts",
+          "com.smartisanos.contacts",
           "com_smartisan_contacts"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "com_smartisan_drivingmode",
-      "name": "com.smartisan.drivingmode",
-      "category": "travel",
+      "name": "驾驶模式（Smartisan）",
+      "category": "system",
       "terms": [
         "com_smartisan_drivingmode",
+        "驾驶模式（Smartisan）",
+        "system",
+        "系统",
         "com.smartisan.drivingmode",
-        "travel",
-        "交通出行"
+        "com.smartisanos.drivingmode"
       ],
       "groups": {
+        "names": [
+          "驾驶模式（Smartisan）"
+        ],
         "identities": [
           "com.smartisan.drivingmode",
+          "com.smartisanos.drivingmode",
           "com_smartisan_drivingmode"
         ],
         "keywords": [
-          "travel",
-          "交通出行"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "com_smartisan_email",
-      "name": "com.smartisan.email",
-      "category": "other",
+      "name": "邮件（Smartisan）",
+      "category": "system",
       "terms": [
         "com_smartisan_email",
+        "邮件（Smartisan）",
+        "system",
+        "系统",
         "com.smartisan.email",
-        "other",
-        "其他"
+        "com.smartisanos.email"
       ],
       "groups": {
+        "names": [
+          "邮件（Smartisan）"
+        ],
         "identities": [
           "com.smartisan.email",
+          "com.smartisanos.email",
           "com_smartisan_email"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "com_smartisan_mms",
-      "name": "com.smartisan.mms",
-      "category": "other",
+      "name": "信息（Smartisan）",
+      "category": "system",
       "terms": [
         "com_smartisan_mms",
+        "信息（Smartisan）",
+        "system",
+        "系统",
         "com.smartisan.mms",
-        "other",
-        "其他"
+        "com.smartisanos.mms"
       ],
       "groups": {
         "names": [
-          "com.smartisan.mms"
+          "信息（Smartisan）"
         ],
         "identities": [
           "com.smartisan.mms",
+          "com.smartisanos.mms",
           "com_smartisan_mms"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "com_smartisan_mover",
-      "name": "com.smartisan.mover",
-      "category": "tools",
+      "name": "换机（Smartisan）",
+      "category": "system",
       "terms": [
         "com_smartisan_mover",
+        "换机（Smartisan）",
+        "system",
+        "系统",
         "com.smartisan.mover",
-        "tools",
-        "工具"
+        "com.smartisanos.mover"
       ],
       "groups": {
+        "names": [
+          "换机（Smartisan）"
+        ],
         "identities": [
           "com.smartisan.mover",
+          "com.smartisanos.mover",
           "com_smartisan_mover"
         ],
         "keywords": [
-          "tools",
-          "工具"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "com_smartisan_notes",
       "name": "锤子便签",
-      "category": "productivity",
+      "category": "system",
       "terms": [
         "com_smartisan_notes",
-        "com.smartisan.notes",
         "锤子便签",
-        "chuizibianqian",
-        "chui zi bian qian",
-        "czbq",
-        "productivity",
-        "商务办公",
-        "备忘录/笔记"
+        "system",
+        "系统",
+        "com.smartisan.notes",
+        "com.smartisanos.notes"
       ],
       "groups": {
         "names": [
           "锤子便签"
         ],
-        "pinyin": [
-          "chuizibianqian",
-          "chui zi bian qian"
-        ],
-        "initials": [
-          "czbq"
-        ],
         "identities": [
           "com.smartisan.notes",
+          "com.smartisanos.notes",
           "com_smartisan_notes"
         ],
         "keywords": [
-          "productivity",
-          "商务办公",
-          "备忘录/笔记"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "com_smartisan_reader",
-      "name": "com.smartisan.reader",
-      "category": "news",
+      "name": "阅读（Smartisan）",
+      "category": "system",
       "terms": [
         "com_smartisan_reader",
+        "阅读（Smartisan）",
+        "system",
+        "系统",
         "com.smartisan.reader",
-        "news",
-        "新闻资讯"
+        "com.smartisanos.reader"
       ],
       "groups": {
+        "names": [
+          "阅读（Smartisan）"
+        ],
         "identities": [
           "com.smartisan.reader",
+          "com.smartisanos.reader",
           "com_smartisan_reader"
         ],
         "keywords": [
-          "news",
-          "新闻资讯"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -56268,25 +56399,45 @@
     },
     {
       "sourceId": "file_manager",
-      "name": "file.manager",
-      "category": "other",
+      "name": "文件管理",
+      "category": "system",
       "terms": [
         "file_manager",
-        "file.manager",
-        "other",
-        "其他"
+        "文件管理",
+        "system",
+        "系统",
+        "com.android.fileexplorer",
+        "com.smartisanos.filemanager",
+        "com.huawei.filemanager",
+        "com.hihonor.filemanager",
+        "com.mi.android.globalFileexplorer",
+        "com.sec.android.app.myfiles",
+        "com.vivo.filemanager",
+        "com.coloros.filemanager",
+        "com.android.documentsui",
+        "com.oneplus.filemanager"
       ],
       "groups": {
         "names": [
-          "file.manager"
+          "文件管理"
         ],
         "identities": [
-          "file.manager",
+          "com.android.fileexplorer",
+          "com.smartisanos.filemanager",
+          "com.huawei.filemanager",
+          "com.hihonor.filemanager",
+          "com.mi.android.globalFileexplorer",
+          "com.sec.android.app.myfiles",
+          "com.vivo.filemanager",
+          "com.coloros.filemanager",
+          "com.android.documentsui",
+          "com.oneplus.filemanager",
           "file_manager"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -56581,49 +56732,85 @@
     },
     {
       "sourceId": "gallery",
-      "name": "gallery",
-      "category": "other",
+      "name": "相册",
+      "category": "system",
       "terms": [
         "gallery",
-        "gallery",
-        "other",
-        "其他"
+        "相册",
+        "system",
+        "系统",
+        "com.android.gallery3d",
+        "com.miui.gallery",
+        "com.sec.android.gallery3d",
+        "com.meizu.media.gallery",
+        "com.vivo.gallery",
+        "com.huawei.gallery",
+        "com.huawei.photos",
+        "com.hihonor.gallery",
+        "com.oneplus.gallery",
+        "com.coloros.gallery3d",
+        "com.htc.album",
+        "com.smartisanos.gallery"
       ],
       "groups": {
         "names": [
-          "gallery"
+          "相册"
         ],
         "identities": [
-          "gallery",
+          "com.android.gallery3d",
+          "com.miui.gallery",
+          "com.sec.android.gallery3d",
+          "com.meizu.media.gallery",
+          "com.vivo.gallery",
+          "com.huawei.gallery",
+          "com.huawei.photos",
+          "com.hihonor.gallery",
+          "com.oneplus.gallery",
+          "com.coloros.gallery3d",
+          "com.htc.album",
+          "com.smartisanos.gallery",
           "gallery"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "game_center",
-      "name": "game.center",
-      "category": "other",
+      "name": "游戏中心",
+      "category": "system",
       "terms": [
         "game_center",
-        "game.center",
-        "other",
-        "其他"
+        "游戏中心",
+        "system",
+        "系统",
+        "com.xiaomi.gamecenter",
+        "com.coloros.gamespace",
+        "com.nearme.gamecenter",
+        "com.oneplus.gamespace",
+        "com.huawei.gamebox",
+        "com.hihonor.gamecenter"
       ],
       "groups": {
         "names": [
-          "game.center"
+          "游戏中心"
         ],
         "identities": [
-          "game.center",
+          "com.xiaomi.gamecenter",
+          "com.coloros.gamespace",
+          "com.nearme.gamecenter",
+          "com.oneplus.gamespace",
+          "com.huawei.gamebox",
+          "com.hihonor.gamecenter",
           "game_center"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -57898,49 +58085,83 @@
     },
     {
       "sourceId": "mail",
-      "name": "mail",
-      "category": "other",
+      "name": "邮件",
+      "category": "system",
       "terms": [
         "mail",
-        "mail",
-        "other",
-        "其他"
+        "邮件",
+        "system",
+        "系统",
+        "com.android.email",
+        "com.google.android.gm",
+        "com.vivo.email",
+        "com.samsung.android.email.provider",
+        "com.huawei.email",
+        "com.smartisanos.email"
       ],
       "groups": {
         "names": [
-          "mail"
+          "邮件"
         ],
         "identities": [
-          "mail",
+          "com.android.email",
+          "com.google.android.gm",
+          "com.vivo.email",
+          "com.samsung.android.email.provider",
+          "com.huawei.email",
+          "com.smartisanos.email",
           "mail"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
     {
       "sourceId": "market",
-      "name": "market",
-      "category": "other",
+      "name": "应用商店",
+      "category": "system",
       "terms": [
         "market",
-        "market",
-        "other",
-        "其他"
+        "应用商店",
+        "system",
+        "系统",
+        "com.smartisanos.appstore",
+        "com.bbk.appstore",
+        "com.vivo.appstore",
+        "com.xiaomi.market",
+        "com.heytap.market",
+        "com.oppo.market",
+        "com.huawei.appmarket",
+        "com.hihonor.appmarket",
+        "com.sec.android.app.samsungapps",
+        "com.meizu.mstore",
+        "com.oneplus.market"
       ],
       "groups": {
         "names": [
-          "market"
+          "应用商店"
         ],
         "identities": [
-          "market",
+          "com.smartisanos.appstore",
+          "com.bbk.appstore",
+          "com.vivo.appstore",
+          "com.xiaomi.market",
+          "com.heytap.market",
+          "com.oppo.market",
+          "com.huawei.appmarket",
+          "com.hihonor.appmarket",
+          "com.sec.android.app.samsungapps",
+          "com.meizu.mstore",
+          "com.oneplus.market",
           "market"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -58447,25 +58668,41 @@
     },
     {
       "sourceId": "messages",
-      "name": "messages",
-      "category": "other",
+      "name": "信息",
+      "category": "system",
       "terms": [
         "messages",
-        "messages",
-        "other",
-        "其他"
+        "信息",
+        "system",
+        "系统",
+        "com.android.mms",
+        "com.android.messaging",
+        "com.google.android.apps.messaging",
+        "com.samsung.android.messaging",
+        "com.huawei.mms",
+        "com.hihonor.mms",
+        "com.oneplus.mms",
+        "com.smartisanos.mms"
       ],
       "groups": {
         "names": [
-          "messages"
+          "信息"
         ],
         "identities": [
-          "messages",
+          "com.android.mms",
+          "com.android.messaging",
+          "com.google.android.apps.messaging",
+          "com.samsung.android.messaging",
+          "com.huawei.mms",
+          "com.hihonor.mms",
+          "com.oneplus.mms",
+          "com.smartisanos.mms",
           "messages"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -58593,25 +58830,43 @@
     },
     {
       "sourceId": "music",
-      "name": "music",
-      "category": "other",
+      "name": "音乐",
+      "category": "system",
       "terms": [
         "music",
-        "music",
-        "other",
-        "其他"
+        "音乐",
+        "system",
+        "系统",
+        "com.android.music",
+        "com.smartisanos.music",
+        "com.miui.player",
+        "com.huawei.music",
+        "com.huawei.hmusic",
+        "com.hihonor.music",
+        "com.android.bbkmusic",
+        "com.oneplus.music",
+        "com.sec.android.app.music"
       ],
       "groups": {
         "names": [
-          "music"
+          "音乐"
         ],
         "identities": [
-          "music",
+          "com.android.music",
+          "com.smartisanos.music",
+          "com.miui.player",
+          "com.huawei.music",
+          "com.huawei.hmusic",
+          "com.hihonor.music",
+          "com.android.bbkmusic",
+          "com.oneplus.music",
+          "com.sec.android.app.music",
           "music"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -59190,25 +59445,43 @@
     },
     {
       "sourceId": "notes",
-      "name": "notes",
-      "category": "other",
+      "name": "便签",
+      "category": "system",
       "terms": [
         "notes",
-        "notes",
-        "other",
-        "其他"
+        "便签",
+        "system",
+        "系统",
+        "com.smartisanos.notes",
+        "com.smartisan.notes",
+        "com.android.notes",
+        "com.miui.notes",
+        "com.coloros.note",
+        "com.oneplus.note",
+        "com.samsung.android.app.notes",
+        "com.huawei.notepad",
+        "com.hihonor.notepad"
       ],
       "groups": {
         "names": [
-          "notes"
+          "便签"
         ],
         "identities": [
-          "notes",
+          "com.smartisanos.notes",
+          "com.smartisan.notes",
+          "com.android.notes",
+          "com.miui.notes",
+          "com.coloros.note",
+          "com.oneplus.note",
+          "com.samsung.android.app.notes",
+          "com.huawei.notepad",
+          "com.hihonor.notepad",
           "notes"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -59309,25 +59582,29 @@
     },
     {
       "sourceId": "one_step",
-      "name": "one.step",
-      "category": "other",
+      "name": "一步（Smartisan）",
+      "category": "system",
       "terms": [
         "one_step",
-        "one.step",
-        "other",
-        "其他"
+        "一步（Smartisan）",
+        "system",
+        "系统",
+        "com.smartisanos.onestep",
+        "com.smartisan.onestep"
       ],
       "groups": {
         "names": [
-          "one.step"
+          "一步（Smartisan）"
         ],
         "identities": [
-          "one.step",
+          "com.smartisanos.onestep",
+          "com.smartisan.onestep",
           "one_step"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -60069,25 +60346,39 @@
     },
     {
       "sourceId": "phone",
-      "name": "phone",
-      "category": "other",
+      "name": "电话",
+      "category": "system",
       "terms": [
         "phone",
-        "phone",
-        "other",
-        "其他"
+        "电话",
+        "system",
+        "系统",
+        "com.android.dialer",
+        "com.google.android.dialer",
+        "com.samsung.android.dialer",
+        "com.oneplus.dialer",
+        "com.android.contacts",
+        "com.huawei.contacts",
+        "com.smartisanos.phone"
       ],
       "groups": {
         "names": [
-          "phone"
+          "电话"
         ],
         "identities": [
-          "phone",
+          "com.android.dialer",
+          "com.google.android.dialer",
+          "com.samsung.android.dialer",
+          "com.oneplus.dialer",
+          "com.android.contacts",
+          "com.huawei.contacts",
+          "com.smartisanos.phone",
           "phone"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -60397,25 +60688,39 @@
     },
     {
       "sourceId": "recorder",
-      "name": "recorder",
-      "category": "other",
+      "name": "录音机",
+      "category": "system",
       "terms": [
         "recorder",
-        "recorder",
-        "other",
-        "其他"
+        "录音机",
+        "system",
+        "系统",
+        "com.android.soundrecorder",
+        "com.android.bbksoundrecorder",
+        "com.coloros.soundrecorder",
+        "com.oneplus.soundrecorder",
+        "com.sec.android.app.voicenote",
+        "com.huawei.soundrecorder",
+        "com.smartisanos.soundrecorder"
       ],
       "groups": {
         "names": [
-          "recorder"
+          "录音机"
         ],
         "identities": [
-          "recorder",
+          "com.android.soundrecorder",
+          "com.android.bbksoundrecorder",
+          "com.coloros.soundrecorder",
+          "com.oneplus.soundrecorder",
+          "com.sec.android.app.voicenote",
+          "com.huawei.soundrecorder",
+          "com.smartisanos.soundrecorder",
           "recorder"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -60554,25 +60859,29 @@
     },
     {
       "sourceId": "settings",
-      "name": "settings",
-      "category": "other",
+      "name": "设置",
+      "category": "system",
       "terms": [
         "settings",
-        "settings",
-        "other",
-        "其他"
+        "设置",
+        "system",
+        "系统",
+        "com.android.settings",
+        "com.smartisanos.settings"
       ],
       "groups": {
         "names": [
-          "settings"
+          "设置"
         ],
         "identities": [
-          "settings",
+          "com.android.settings",
+          "com.smartisanos.settings",
           "settings"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -60788,25 +61097,29 @@
     },
     {
       "sourceId": "smartisan_screen_recording",
-      "name": "smartisan.screen.recording",
-      "category": "other",
+      "name": "录屏（Smartisan）",
+      "category": "system",
       "terms": [
         "smartisan_screen_recording",
+        "录屏（Smartisan）",
+        "system",
+        "系统",
         "smartisan.screen.recording",
-        "other",
-        "其他"
+        "com.smartisanos.screenrecorder"
       ],
       "groups": {
         "names": [
-          "smartisan.screen.recording"
+          "录屏（Smartisan）"
         ],
         "identities": [
           "smartisan.screen.recording",
+          "com.smartisanos.screenrecorder",
           "smartisan_screen_recording"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -61877,25 +62190,45 @@
     },
     {
       "sourceId": "weather",
-      "name": "weather",
-      "category": "other",
+      "name": "天气",
+      "category": "system",
       "terms": [
         "weather",
-        "weather",
-        "other",
-        "其他"
+        "天气",
+        "system",
+        "系统",
+        "com.smartisanos.weather",
+        "com.miui.weather2",
+        "com.huawei.android.totemweather",
+        "com.huawei.weather",
+        "com.hihonor.weather",
+        "com.meizu.flyme.weather",
+        "com.vivo.weather",
+        "com.coloros.weather2",
+        "com.oneplus.weather",
+        "com.sec.android.daemonapp"
       ],
       "groups": {
         "names": [
-          "weather"
+          "天气"
         ],
         "identities": [
-          "weather",
+          "com.smartisanos.weather",
+          "com.miui.weather2",
+          "com.huawei.android.totemweather",
+          "com.huawei.weather",
+          "com.hihonor.weather",
+          "com.meizu.flyme.weather",
+          "com.vivo.weather",
+          "com.coloros.weather2",
+          "com.oneplus.weather",
+          "com.sec.android.daemonapp",
           "weather"
         ],
         "keywords": [
-          "other",
-          "其他"
+          "system",
+          "系统",
+          "系统应用"
         ]
       }
     },
@@ -62830,13 +63163,13 @@
     "com.google.android.apps.translate": "com_google_android_apps_translate",
     "com.google.android.apps.translateic.launcher": "com_google_android_apps_translateic_launcher",
     "com.google.android.apps.walletnfcrel": "com_google_android_apps_walletnfcrel",
-    "com.google.android.calculator": "com_google_android_calculator",
-    "com.google.android.calendar": "com_google_android_calendar",
+    "com.google.android.calculator": "calculator",
+    "com.google.android.calendar": "calendar",
     "com.google.android.contacts": "com_google_android_contacts",
-    "com.google.android.deskclock": "com_google_android_deskclock",
-    "com.google.android.dialer": "com_google_android_dialer",
+    "com.google.android.deskclock": "clock",
+    "com.google.android.dialer": "phone",
     "com.google.android.email": "com_google_android_email",
-    "com.google.android.gm": "com_google_android_gm",
+    "com.google.android.gm": "mail",
     "com.google.android.gms": "com_google_android_gms",
     "com.google.android.gmscommon.settings.icon": "com_google_android_gmscommon_settings_icon",
     "com.google.android.gmsz.com.google.android.gms": "com_google_android_gmsz_com_google_android_gms",
@@ -62924,11 +63257,11 @@
     "com.hotelvp.tonight": "com_hotelvp_tonight",
     "com.hp.mit.atmobile.kfc": "com_hp_mit_atmobile_kfc",
     "com.hsj.ccae37": "com_hsj_ccae37",
-    "com.htc.album": "com_htc_album",
+    "com.htc.album": "gallery",
     "com.htc.android.mail": "com_htc_android_mail",
     "com.htc.android.worldclock": "com_htc_android_worldclock",
     "com.htc.calendar": "com_htc_calendar",
-    "com.htc.camera": "com_htc_camera",
+    "com.htc.camera": "camera",
     "com.htc.contacts": "com_htc_contacts",
     "com.htc.fm": "com_htc_fm",
     "com.htc.lucy": "com_htc_lucy",
@@ -63218,15 +63551,15 @@
     "com.meizu.flyme.launcher": "com_meizu_flyme_launcher",
     "com.meizu.flyme.toolbox": "com_meizu_flyme_toolbox",
     "com.meizu.flyme.update": "com_meizu_flyme_update",
-    "com.meizu.flyme.weather": "com_meizu_flyme_weather",
-    "com.meizu.media.camera": "com_meizu_media_camera",
-    "com.meizu.media.gallery": "com_meizu_media_gallery",
+    "com.meizu.flyme.weather": "weather",
+    "com.meizu.media.camera": "camera",
+    "com.meizu.media.gallery": "gallery",
     "com.meizu.media.life": "com_meizu_media_life",
     "com.meizu.media.music": "com_meizu_media_music",
     "com.meizu.media.painter": "com_meizu_media_painter",
     "com.meizu.media.reader": "com_meizu_media_reader",
     "com.meizu.media.video": "com_meizu_media_video",
-    "com.meizu.mstore": "com_meizu_mstore",
+    "com.meizu.mstore": "market",
     "com.meizu.net.map": "com_meizu_net_map",
     "com.meizu.notepaper": "com_meizu_notepaper",
     "com.meizu.safe": "com_meizu_safe",
@@ -63261,14 +63594,14 @@
     "com.miui.compass": "com_miui_compass",
     "com.miui.fm": "com_miui_fm",
     "com.miui.fmradio": "com_miui_fmradio",
-    "com.miui.gallery": "com_miui_gallery",
+    "com.miui.gallery": "gallery",
     "com.miui.home": "com_miui_home",
-    "com.miui.notes": "com_miui_notes",
-    "com.miui.player": "com_miui_player",
+    "com.miui.notes": "notes",
+    "com.miui.player": "music",
     "com.miui.securitycenter": "com_miui_securitycenter",
     "com.miui.video": "com_miui_video",
     "com.miui.voiceassist": "com_miui_voiceassist",
-    "com.miui.weather2": "com_miui_weather2",
+    "com.miui.weather2": "weather",
     "com.mm.wxdh": "com_mm_wxdh",
     "com.mmbox.xbrowser": "com_mmbox_xbrowser",
     "com.mmgame.stickman": "com_mmgame_stickman",
@@ -63583,16 +63916,16 @@
     "com.sdu.didi.psnger": "com_sdu_didi_psnger",
     "com.sdu.didi.psngery.com.sdu.didi.psnger": "com_sdu_didi_psngery_com_sdu_didi_psnger",
     "com.sdu.didi.psngerz.com.sdu.didi.psnger": "com_sdu_didi_psngerz_com_sdu_didi_psnger",
-    "com.sec.android.app.camera": "com_sec_android_app_camera",
-    "com.sec.android.app.clockpackage": "com_sec_android_app_clockpackage",
-    "com.sec.android.app.music": "com_sec_android_app_music",
-    "com.sec.android.app.myfiles": "com_sec_android_app_myfiles",
-    "com.sec.android.app.popupcalculator": "com_sec_android_app_popupcalculator",
-    "com.sec.android.app.samsungapps": "com_sec_android_app_samsungapps",
-    "com.sec.android.app.sbrowser": "com_sec_android_app_sbrowser",
+    "com.sec.android.app.camera": "camera",
+    "com.sec.android.app.clockpackage": "clock",
+    "com.sec.android.app.music": "music",
+    "com.sec.android.app.myfiles": "file_manager",
+    "com.sec.android.app.popupcalculator": "calculator",
+    "com.sec.android.app.samsungapps": "market",
+    "com.sec.android.app.sbrowser": "browser",
     "com.sec.android.app.shealth": "com_sec_android_app_shealth",
-    "com.sec.android.app.voicenote": "com_sec_android_app_voicenote",
-    "com.sec.android.gallery3d": "com_sec_android_gallery3d",
+    "com.sec.android.app.voicenote": "recorder",
+    "com.sec.android.gallery3d": "gallery",
     "com.sec.chaton": "com_sec_chaton",
     "com.secretlisa.sleep": "com_secretlisa_sleep",
     "com.secretlisa.xueba": "com_secretlisa_xueba",
@@ -64024,10 +64357,10 @@
     "com.xiaoji.emulator": "com_xiaoji_emulator",
     "com.xiaomi.account": "com_xiaomi_account",
     "com.xiaomi.channel": "com_xiaomi_channel",
-    "com.xiaomi.gamecenter": "com_xiaomi_gamecenter",
+    "com.xiaomi.gamecenter": "game_center",
     "com.xiaomi.hm.health": "com_xiaomi_hm_health",
     "com.xiaomi.jr": "com_xiaomi_jr",
-    "com.xiaomi.market": "com_xiaomi_market",
+    "com.xiaomi.market": "market",
     "com.xiaomi.o2o": "com_xiaomi_o2o",
     "com.xiaomi.router": "com_xiaomi_router",
     "com.xiaomi.routeric.launcher": "com_xiaomi_routeric_launcher",
@@ -64418,7 +64751,130 @@
     "youcan.reader": "youcan_reader",
     "yoyo.vilo.im": "yoyo_vilo_im",
     "zsj.android.uninstall": "zsj_android_uninstall",
-    "zz.dela.cmcc.traffic": "zz_dela_cmcc_traffic"
+    "zz.dela.cmcc.traffic": "zz_dela_cmcc_traffic",
+    "com.android.settings": "settings",
+    "com.smartisanos.settings": "settings",
+    "com.android.camera": "camera",
+    "com.android.camera2": "camera",
+    "com.huawei.camera": "camera",
+    "com.vivo.camera": "camera",
+    "com.oplus.camera": "camera",
+    "com.oneplus.camera": "camera",
+    "com.hihonor.camera": "camera",
+    "com.android.gallery3d": "gallery",
+    "com.vivo.gallery": "gallery",
+    "com.huawei.gallery": "gallery",
+    "com.huawei.photos": "gallery",
+    "com.hihonor.gallery": "gallery",
+    "com.oneplus.gallery": "gallery",
+    "com.coloros.gallery3d": "gallery",
+    "com.smartisanos.gallery": "gallery",
+    "com.android.deskclock": "clock",
+    "com.smartisanos.clock": "com_smartisan_clock",
+    "com.android.BBKClock": "clock",
+    "com.huawei.deskclock": "clock",
+    "com.hihonor.deskclock": "clock",
+    "com.oneplus.deskclock": "clock",
+    "com.coloros.alarmclock": "clock",
+    "com.android.calendar": "calendar",
+    "com.bbk.calendar": "calendar",
+    "com.samsung.android.calendar": "calendar",
+    "com.huawei.calendar": "calendar",
+    "com.oneplus.calendar": "calendar",
+    "com.smartisanos.calendar": "calendar",
+    "com.smartisanos.weather": "weather",
+    "com.huawei.android.totemweather": "weather",
+    "com.huawei.weather": "weather",
+    "com.hihonor.weather": "weather",
+    "com.vivo.weather": "weather",
+    "com.coloros.weather2": "weather",
+    "com.oneplus.weather": "weather",
+    "com.sec.android.daemonapp": "weather",
+    "com.smartisanos.notes": "com_smartisan_notes",
+    "com.android.notes": "notes",
+    "com.coloros.note": "notes",
+    "com.oneplus.note": "notes",
+    "com.samsung.android.app.notes": "notes",
+    "com.huawei.notepad": "notes",
+    "com.hihonor.notepad": "notes",
+    "com.android.fileexplorer": "file_manager",
+    "com.smartisanos.filemanager": "file_manager",
+    "com.huawei.filemanager": "file_manager",
+    "com.hihonor.filemanager": "file_manager",
+    "com.mi.android.globalFileexplorer": "file_manager",
+    "com.vivo.filemanager": "file_manager",
+    "com.coloros.filemanager": "file_manager",
+    "com.android.documentsui": "file_manager",
+    "com.oneplus.filemanager": "file_manager",
+    "com.android.calculator2": "calculator",
+    "com.miui.calculator": "calculator",
+    "com.huawei.calculator": "calculator",
+    "com.hihonor.calculator": "calculator",
+    "com.android.bbkcalculator": "calculator",
+    "com.coloros.calculator": "calculator",
+    "com.oneplus.calculator": "calculator",
+    "com.smartisanos.calculator": "calculator",
+    "com.android.soundrecorder": "recorder",
+    "com.android.bbksoundrecorder": "recorder",
+    "com.coloros.soundrecorder": "recorder",
+    "com.oneplus.soundrecorder": "recorder",
+    "com.huawei.soundrecorder": "recorder",
+    "com.smartisanos.soundrecorder": "recorder",
+    "com.android.dialer": "phone",
+    "com.samsung.android.dialer": "phone",
+    "com.oneplus.dialer": "phone",
+    "com.android.contacts": "phone",
+    "com.huawei.contacts": "phone",
+    "com.smartisanos.phone": "phone",
+    "com.android.mms": "messages",
+    "com.android.messaging": "messages",
+    "com.google.android.apps.messaging": "messages",
+    "com.samsung.android.messaging": "messages",
+    "com.huawei.mms": "messages",
+    "com.hihonor.mms": "messages",
+    "com.oneplus.mms": "messages",
+    "com.smartisanos.mms": "com_smartisan_mms",
+    "com.android.email": "mail",
+    "com.vivo.email": "mail",
+    "com.samsung.android.email.provider": "mail",
+    "com.huawei.email": "mail",
+    "com.smartisanos.email": "com_smartisan_email",
+    "com.android.browser": "browser",
+    "com.vivo.browser": "browser",
+    "com.huawei.browser": "browser",
+    "com.hihonor.browser": "browser",
+    "com.heytap.browser": "browser",
+    "com.oppo.browser": "browser",
+    "com.meizu.flyme.browser": "browser",
+    "com.smartisanos.browser": "browser",
+    "com.smartisanos.appstore": "market",
+    "com.bbk.appstore": "market",
+    "com.vivo.appstore": "market",
+    "com.heytap.market": "market",
+    "com.oppo.market": "market",
+    "com.huawei.appmarket": "market",
+    "com.hihonor.appmarket": "market",
+    "com.oneplus.market": "market",
+    "com.android.music": "music",
+    "com.smartisanos.music": "music",
+    "com.huawei.music": "music",
+    "com.huawei.hmusic": "music",
+    "com.hihonor.music": "music",
+    "com.android.bbkmusic": "music",
+    "com.oneplus.music": "music",
+    "com.coloros.gamespace": "game_center",
+    "com.nearme.gamecenter": "game_center",
+    "com.oneplus.gamespace": "game_center",
+    "com.huawei.gamebox": "game_center",
+    "com.hihonor.gamecenter": "game_center",
+    "com.smartisanos.contacts": "com_smartisan_contacts",
+    "com.smartisanos.reader": "com_smartisan_reader",
+    "com.smartisanos.drivingmode": "com_smartisan_drivingmode",
+    "com.smartisanos.mover": "com_smartisan_mover",
+    "com.smartisanos.bbs": "com_smartisan_bbs",
+    "com.smartisanos.screenrecorder": "smartisan_screen_recording",
+    "com.smartisanos.onestep": "one_step",
+    "com.smartisan.onestep": "one_step"
   },
   "components": {},
   "pronunciations": {
@@ -72948,5 +73404,5 @@
       "lzjd"
     ]
   },
-  "revision": "3d5f5a9412372a74"
+  "revision": "ed06605327c19f73"
 }
