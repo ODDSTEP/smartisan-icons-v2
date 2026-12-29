@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "releaseId": "20261228-49dbf521508c",
-  "revision": "ed06605327c19f73",
-  "revisionSeq": 3,
+  "releaseId": "20261229-75e8256df2f3",
+  "revision": "bd9ad91eb8baa084",
+  "revisionSeq": 4,
   "mirror": "GHProxy",
   "files": {
     "catalog": {
       "path": "icons/catalog.json",
-      "sha256": "07bb00300b6ab69e38f0ab8bebfe18247b5c1b89636928ff7dcc5b0273c098c7",
-      "bytes": 2369125
+      "sha256": "a6fc6dc7bdf33218fb95521d46418a8607f49702f5a798984b7dbc3f101ca713",
+      "bytes": 2369544
     },
     "index": {
       "path": "icons/index.json",
-      "sha256": "0cdf6b9af1228326bd7bac8997fb84a2e4620298eed8ecb3515cf649462ac2b3",
-      "bytes": 454401
+      "sha256": "1d6c0e0b075adb52f56ce38d12c34ba5577c739a773284dc53f3a31624d0bb10",
+      "bytes": 454591
     },
     "variants": {
       "path": "icons/variants.json",
-      "sha256": "4e412764f05a3760a9b3b4d358379ebd86dcd0cd05fe3983e9582769235a0f19",
-      "bytes": 160182
+      "sha256": "282592993ee80644b1fc7b1faa667f4e95a393c77ffa9128cbee228aa16a68a8",
+      "bytes": 160240
     },
     "search_index": {
       "path": "icons/search-index.json",
-      "sha256": "d1e5eb6d944a4172225373c7abb40914d00f9d6ce2690c0cbeb56de12f2622f0",
-      "bytes": 1657614
+      "sha256": "dac2f9a14e2baadcc9d5f532bdb838d5716d397eacab6e8d4e2339b88d6c7878",
+      "bytes": 1658074
     }
   }
 }

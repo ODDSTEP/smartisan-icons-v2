@@ -84229,6 +84229,25 @@
         "tencent:zh_CN:zz.dela.cmcc.traffic": "not_found"
       },
       "pinyin": {}
+    },
+    "com.miHoYo.Nap": {
+      "name": "绝区零",
+      "category": "other",
+      "packages": [
+        "com.miHoYo.Nap"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "icons": [
+        "com.miHoYo.Nap"
+      ],
+      "primary": "com.miHoYo.Nap",
+      "tags": [],
+      "evidence": [],
+      "nameStatus": "unverified",
+      "categoryStatus": "unresolved",
+      "review": {},
+      "pinyin": {}
     }
   },
   "components": {}

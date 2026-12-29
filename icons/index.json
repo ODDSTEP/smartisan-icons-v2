@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "path": "icons/drawable/{sourceId}.png",
-  "count": 2245,
+  "count": 2246,
   "icons": [
     {
       "package": "about_profile_image",
@@ -13472,6 +13472,12 @@
       "file": "zz_dela_cmcc_traffic.png",
       "bytes": 62587,
       "sha256": "99c67e1acf0b60400910c233d6a4b9d3d0dda1d4b29b4e16155095159239c6f6"
+    },
+    {
+      "package": "com.miHoYo.Nap",
+      "file": "com.miHoYo.Nap.png",
+      "bytes": 352305,
+      "sha256": "0b738b94c09846fa16aac02ace82693f3d404d9d97c64c4411d19e12ef4ebb63"
     }
   ],
   "note": "Immutable sourceIds; catalog supplies metadata, variants supplies legacy candidates.",

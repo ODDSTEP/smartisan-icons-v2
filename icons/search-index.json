@@ -62504,6 +62504,29 @@
           "工具"
         ]
       }
+    },
+    {
+      "sourceId": "com.miHoYo.Nap",
+      "name": "绝区零",
+      "category": "other",
+      "terms": [
+        "com.miHoYo.Nap",
+        "绝区零",
+        "other",
+        "其他"
+      ],
+      "groups": {
+        "names": [
+          "绝区零"
+        ],
+        "identities": [
+          "com.miHoYo.Nap"
+        ],
+        "keywords": [
+          "other",
+          "其他"
+        ]
+      }
     }
   ],
   "packages": {
@@ -64874,7 +64897,8 @@
     "com.smartisanos.bbs": "com_smartisan_bbs",
     "com.smartisanos.screenrecorder": "smartisan_screen_recording",
     "com.smartisanos.onestep": "one_step",
-    "com.smartisan.onestep": "one_step"
+    "com.smartisan.onestep": "one_step",
+    "com.miHoYo.Nap": "com.miHoYo.Nap"
   },
   "components": {},
   "pronunciations": {
@@ -73404,5 +73428,5 @@
       "lzjd"
     ]
   },
-  "revision": "ed06605327c19f73"
+  "revision": "bd9ad91eb8baa084"
 }
