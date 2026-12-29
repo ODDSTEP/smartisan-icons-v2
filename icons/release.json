@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "releaseId": "20261229-75e8256df2f3",
-  "revision": "bd9ad91eb8baa084",
-  "revisionSeq": 4,
+  "releaseId": "20261229-fb6d24de9219",
+  "revision": "603300a0e24a0ca9",
+  "revisionSeq": 5,
   "mirror": "GHProxy",
   "files": {
     "catalog": {
       "path": "icons/catalog.json",
-      "sha256": "a6fc6dc7bdf33218fb95521d46418a8607f49702f5a798984b7dbc3f101ca713",
-      "bytes": 2369544
+      "sha256": "a1a687b1f618f72e983a52f602549b4c4a126b3af91e93592c4f425f0dcfdb79",
+      "bytes": 1617807
     },
     "index": {
       "path": "icons/index.json",
@@ -22,8 +22,8 @@
     },
     "search_index": {
       "path": "icons/search-index.json",
-      "sha256": "dac2f9a14e2baadcc9d5f532bdb838d5716d397eacab6e8d4e2339b88d6c7878",
-      "bytes": 1658074
+      "sha256": "50217c358c468e24f06b7ffe791d95290f84d1387c14ffe16a3bb0a2d040efe7",
+      "bytes": 1029555
     }
   }
 }
